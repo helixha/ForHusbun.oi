@@ -1,11 +1,7 @@
-# ForHusbun.oi
-Press+Start+2P&display=swap" rel="stylesheet" />
-
-  <style>
+ <style>
     /* Reset and base styling */
     * {<!DOCTYPE html>
 <html lang="en">
-<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>A Gift For My Husbun :3 - Pixel Art</title>
