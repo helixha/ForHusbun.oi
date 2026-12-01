@@ -372,7 +372,7 @@
 
         Anyways...Thank you for being my sweeett boyyyy, my safe place, and my sweetest husbun. Iloveeyouuumoreeee from the end of the universe and back. MWAAAAAHHHH i love you babbbyyyy i hope you like what i made;3 also sorry for the longggggg letterr xd
       </div>
-      <div class="letter-signoff" id="letterSignoff">Alwaysss yours, Wifebunnnn:3 </Wifebunnnn:3> 💕</div>
+      <div class="letter-signoff" id="letterSignoff">Alwaysss yours, Wifebunnnn:3 💕</div>
       <div class="pixel-btn-row">
         <button class="pixel-btn" data-close="letterModal">CLOSE LETTER</button>
       </div>
