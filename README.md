@@ -1,5 +1,4 @@
 # ForHusbun.oi
-for mah sweet benchi
 Press+Start+2P&display=swap" rel="stylesheet" />
 
   <style>
